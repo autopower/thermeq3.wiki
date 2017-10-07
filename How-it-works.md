@@ -1,4 +1,3 @@
-# How it works?
 Please take a look at this flowchart. This flowchart is simple representation of decision process. Green color denotes variables.
 ![flow1](https://raw.githubusercontent.com/autopower/thermeq3/master/flowchart/flowchart_1.png)
 
