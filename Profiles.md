@@ -15,7 +15,7 @@ Day table values in list are:
 * <start_time>: when profile starts, e.g. first profile start at 00:00
 * <end_time>: when profile ends, e.g. 06:00
 * <valve_switch>: switch percent for valve, when valve is counted, 34%
-* <preference>: what preference mode is used, total or per, e.g. per
+* <preference_switch>: what preference mode is used, total or per, e.g. per
 * <check_interval>:  how often are valves checked, ins seconds: e.g. 180 sec
 * <valve_num>: how many valves must be over <valve_switch>
 
@@ -31,6 +31,6 @@ Temp table values in list are:
 * <start_temp>: when profile starts, e.g. first profile start at -30 degC
 * <end_temp>: when profile ends, e.g. -20 degC
 * <valve_switch>: switch percent for valve, when valve is counted, e.g. 20%
-* <preference>: what preference mode is used, total or per, e.g. per
+* <preference_switch>: what preference mode is used, total or per, e.g. per
 * <check_interval>:  how often are valves checked, ins seconds: e.g. 180 sec
 * <valve_num>: how many valves must be over <valve_switch>
