@@ -8,13 +8,7 @@
 * credentials for mail server with TLS (or modify code)
 * storage space on microSD or USB
  
-# Setup
-Please follow these steps:
-* setup and install hardware
-* [install application](https://github.com/autopower/thermeq3/wiki/install-application)
-* modify config
-
-## Setup and install hardware
+# Setup and install hardware
 1. Verify your ELV/EQ-3 MAX! Cube is up and running, and get its IP address.
 1. On Arduino Yún or other Linux board with Arduino's Python Bridge library installed
 1. Wire 3 status LEDs and boiler relay as per `sketch` directory (circuit diagram or Fritzing sketch)
