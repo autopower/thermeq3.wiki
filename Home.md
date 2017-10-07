@@ -1,1 +1,5 @@
 Welcome to the [thermeq3 wiki](https://github.com/autopower/thermeq3/wiki/thermeq3-wiki)!
+
+# Installation
+1. [Setup hardware](https://github.com/autopower/thermeq3/wiki/setup-hardware)
+1. [Install application](https://github.com/autopower/thermeq3/wiki/install-application)
