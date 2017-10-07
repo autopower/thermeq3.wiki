@@ -11,3 +11,19 @@ Access yún via ssh (e.g. Windows users can use putty)
 
 # I want to install latest working alpha version
 Just use `wget --no-check-certificate --quiet --output-document /root/upgrade.sh https://raw.githubusercontent.com/autopower/thermeq3/master/install/alpha/upgrade.sh;chmod +x /root/upgrade.sh`
+
+# Run install script
+```
+cd /root
+./install.sh thermeq3
+```
+You can change thermeq3 name to your own.
+
+# Get config file support
+`wget --no-check-certificate --quiet --output-document /root/config_me.py https://raw.githubusercontent.com/autopower/thermeq3/master/install/current/config_me.py;chmod +x /root/config_me.py`
+and run it:
+```
+cd /root
+./config_me.py
+```
+Please answer questions and check final config file in JSON format vi `cat` or `vi`.
