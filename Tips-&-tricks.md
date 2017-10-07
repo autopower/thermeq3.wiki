@@ -11,3 +11,6 @@ Starting V250 you can add these valves to config file via config file. Or manual
 ```
 * Save file and wait. If you aren't sporting `vi` just use browser and set ignored with URL: `http://<arduino.local>/data/put/ignored/{"06ABCD": 1924991999, "06ABCE": 1924991999}`
 And why 1924991999? It's simple, this is time since epoch, 1924991999=31/Dec/2030.
+
+## How to delete device/valve from max!cube
+Sometimes Max!Cube contains non functional devices or some remnants from old installations. If you need remove this specific device from cube [use this script](https://github.com/autopower/thermeq3/blob/master/support/del_dev.py). Please follow instructions in code comments.
