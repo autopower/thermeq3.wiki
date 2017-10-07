@@ -9,9 +9,9 @@ thermeq3 features:
 * senses open windows and start heating after safe time to eliminate "panic" heating after forced ventilation
 * any event on MAX! cube tracked down to log file
 * notifies owner about opened windows after defined period, this period is automatically set according to external temperature
-* owner can set various intervals for any important value
+* owner [can set various intervals](https://github.com/autopower/thermeq3/wiki/Modyfing-thermeq3) for any important value
 * autoupdate from github
-* simple self diagnostics
+* simple self [diagnostics](https://github.com/autopower/thermeq3/wiki/Diagnostics-and-debug)
 * can be remote controlled via standard yún features (http/https)
 * daily summary
 * simple html status on user selectable port (via uhttpd)
