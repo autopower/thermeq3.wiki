@@ -14,8 +14,8 @@ self.day = [["00:00", "06:00", 34, "per", 180, 2],
 Day table values in list are:
 * <start_time>: when profile starts, e.g. first profile start at 00:00
 * <end_time>: when profile ends, e.g. 06:00
-* <valve_switch>: switch % for valve, when valve is counted, e.g. 34
-* <used mode>: what preference mode is uses, total or per, e.g. per
+* <valve_switch>: switch percent for valve, when valve is counted
+* <preference>: what preference mode is uses, total or per, e.g. per
 * <check_interval>:  how often are valves checked, ins seconds: e.g. 180 sec
 * <valve_num>: how many valves must be over <valve_switch>
 
