@@ -6,4 +6,5 @@ Check [this page](https://github.com/autopower/thermeq3/wiki/How-it-works) for b
 1. [Install application](https://github.com/autopower/thermeq3/wiki/install-application)
 1. [Modify config file](https://github.com/autopower/thermeq3/wiki/Config-file)
 
+You can modify thermeq3 parameters, [take a look](https://github.com/autopower/thermeq3/wiki/Modyfing-thermeq3) how you can do it.
 If you experience any problem or error [check diag apge](https://github.com/autopower/thermeq3/wiki/Diagnostics-and-debug).
