@@ -20,6 +20,7 @@ Day table values in list are:
 * <valve_num>: how many valves must be over <valve_switch>
 
 ## Temp based profile
+Temp table functionality relies on outside temperature from Yahoo or OWM services. Please setup your location in config file!
 ```
 self.temp = [[-30, -20, 20, "per", 90, 2],
             [-20, -10, 25, "per", 120, 2],
