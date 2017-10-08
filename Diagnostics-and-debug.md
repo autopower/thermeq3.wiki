@@ -6,7 +6,7 @@ Python code produce these files:
 * `/mnt/sd<x1>/<device_name>.bridge` saved bridge client values
 * `/mnt/sd<x1>/<device_name>.bridge.json` bridge values for dashboard
 
-Please note, that x1 stands for a1 or b1, so full path will be `/mnt/sda1` or `/mnt/sdb1`.
+`x1` stands for a1 or b1, so full path will be `/mnt/sda1` or `/mnt/sdb1`.
 
 # How to collect diag infos?
 If something goes wrong, please do some diagnostics and paste results to the issues.
