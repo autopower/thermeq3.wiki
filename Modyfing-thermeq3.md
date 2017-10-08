@@ -1,5 +1,4 @@
-# Modyfing thermeq3
-## Variables in bridge
+# Variables in bridge
 You can access variables by using standard yún bridge: `http://arduino.local/data/get/<variable_name>`
 * `devname` = device name
 * `error` = errors since last status reports
