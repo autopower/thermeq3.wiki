@@ -1,5 +1,5 @@
 # How profiles works
-By modyfing `self.day` or `self.temp` variables in `t3_var.py` file in `/root/thermeq3` directory you can use profiles. You must also change bridge value `profile` from `normal` to:
+You must modify python code, by modyfing `self.day` or `self.temp` variables in `t3_var.py` file in `/root/thermeq3` directory you can use profiles. You must also change bridge value `profile` from `normal` to:
 * `time` for using `self.day` table or
 * `temp` to use `self.temp` table.
 
