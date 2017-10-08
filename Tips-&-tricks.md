@@ -1,4 +1,3 @@
-# Tips and tricks
 ## How to ignore some valves "forever"
 Starting V250 you can add these valves to config file via config file. Or manually by editing bridge file:
 * after succesfull start of thermeq3, check log file for heater thermostat IDs (HT)
