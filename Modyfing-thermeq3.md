@@ -36,8 +36,10 @@ You can access variables by using standard yún bridge: `http://arduino.local/da
 * `error` = errors since last status reports
 * `status` = status of device (heating, idle, starting, error)
 * `totalerrs` = total errors from start
-* `valve_pos` = see above
+* `valve_switch` = when valve position is over `valve_switch` then heating is started (see `valves`)
 * `total_switch` = sum of valve positions, no matter how many valves are in house
+* `valves` = how many valves must be over `valve_switch` to start heating
+* `svpnmw` = if single valve position is over this value, heating is started, no matter how many valves is over this number
 * `interval` = see above
 * `heattime` = total heat time from start, in seconds
 * `command` = please take a look below
