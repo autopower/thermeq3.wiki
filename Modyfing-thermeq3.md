@@ -63,8 +63,8 @@ You can send command for thermeq by using standard yún bridge: `http://arduino.
 `quit` quits application
 
 ### Reinit thermeq3 or bridge
-`init` reinits python app
-`rebridge` reloads bridge file
+* `init` reinits python app
+* `rebridge` reloads bridge file
 
 ### Control logging verbosity
 `log_debug` turns on logging on debug level
