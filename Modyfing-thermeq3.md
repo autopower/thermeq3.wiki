@@ -40,7 +40,7 @@ You can access variables by using standard yún bridge: `http://arduino.local/da
 * `ignored` = hard ignored valves, which are ignored until 31/Dec/2030
 * `interval` = interval for checking Max!Cube, in seconds,
 * `no_oww` = set 1 if you don't wanna receive open window warnings, otherwise 0
-* `open_window_list` = list of open windows as dictionary "{'<id>': ['<room_number>', '<room_name>']}", 
+* `open_window_list` = list of open windows as dictionary `{'<id>': ['<room_number>', '<room_name>']}`
 * `preference` = preference mode "per" or "total"
 * `profile` = profile mode, "normal", "temp" or "time", [what is profile](https://github.com/autopower/thermeq3/wiki/Profiles)
 * `status` = status of device (heating, idle, starting, error)
