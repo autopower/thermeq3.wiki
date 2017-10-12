@@ -6,7 +6,7 @@ bridge file contains `system_status` keyword.
       * "<valve_position>",
       * "<set_temperature>",
       * "<actual_temperature>",
-      * "<is_valve_counted_as_heating[0:1]",
+      * "<is_valve_counted_as_heating[0:1]>",
       * "<ignored_until>",
       * "<valve_status_byte>"
     * ]
