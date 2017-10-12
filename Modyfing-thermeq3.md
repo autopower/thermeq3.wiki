@@ -1,7 +1,7 @@
 # Arduino sketch
 ## Code
 There are two parts of thermeq3:
-* python code, upload into /root/ files nsm.py and config.py and then please edit config.py
+* python code, upload into /root/ files nsm.py and run config script or edit thermeq3.json
 * **arduino code, upload with IDE**, 
 
 ## What I can change in sketch?
