@@ -35,7 +35,7 @@ You can access variables by using standard yún bridge: `http://arduino.local/da
 * `app_uptime` = application uptime in seconds, 
 * `autoupdate` = if True autoupdate is enabled, False otherwise
 * `command` =  please take a look below
-* `heattime` = total heat time from the midnight, in seconds
+* `heattime` = total heat time from the midnight, in seconds, format `<date>: [<seconds>, <touchtime>]`, at the end of the day this value is written in to the logfile
 * `ignore_opened` = how long is ignored opened windows, in minutes 
 * `ignored` = hard ignored valves, which are ignored until 31/Dec/2030
 * `interval` = interval for checking Max!Cube, in seconds,
