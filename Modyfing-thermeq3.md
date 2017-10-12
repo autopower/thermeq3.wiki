@@ -32,18 +32,27 @@ In arduino sketch
 # Python code
 ## Variables in bridge
 You can access variables by using standard yún bridge: `http://arduino.local/data/get/<variable_name>`
-* `devname` = device name
-* `error` = errors since last status reports
-* `status` = status of device (heating, idle, starting, error)
-* `totalerrs` = total errors from start
-* `valve_switch` = when valve position is over `valve_switch` then heating is started (see `valves`)
-* `total_switch` = sum of valve positions, no matter how many valves are in house
-* `valves` = how many valves must be over `valve_switch` to start heating
-* `svpnmw` = if single valve position is over this value, heating is started, no matter how many valves is over this number
-* `interval` = see above
-* `heattime` = total heat time from start, in seconds
-* `command` = please take a look below
+* `app_uptime` = application uptime in seconds, 
+* `autoupdate` = if True autoupdate is enabled, False otherwise
+* `command` =  please take a look below
+* `heattime` = total heat time from the midnight, in seconds
+* `ignore_opened` = how long is ignored opened windows, in minutes 
 * `ignored` = hard ignored valves, which are ignored until 31/Dec/2030
+* `interval` = interval for checking Max!Cube, in seconds,
+* `no_oww` = set 1 if you don't wanna receive open window warnings, otherwise 0
+* `open_window_list` = list of open windows as dictionary "{'<id>': ['<room_number>', '<room_name>']}", 
+* `preference` = preference mode "per" or "total"
+* `profile` = profile mode, "normal", "temp" or "time", [what is profile](https://github.com/autopower/thermeq3/wiki/Profiles)
+* `status` = status of device (heating, idle, starting, error)
+* `svpnmw` = if single valve position is over this value, heating is started, no matter how many valves is over this number
+* `system_status` = [link](https://github.com/autopower/thermeq3/wiki/system_status-in-bridge-file)
+* `total_switch` = sum of valve positions, no matter how many valves are in house
+* `touch` = timestamp of last bridgefile touch 
+* `uptime` = system uptime 
+* `valve_switch` = when valve position is over `valve_switch` then heating is started (see `valves`)
+* `valves` = how many valves must be over `valve_switch` to start heating
+* `wrong_key` = which key from bridge file was faulty or misinterpret
+
 If you want change some values when nsm.py is running, just browse to `http://arduino.ip/data/put/interval/<your value>` 
 to change 'interval' setting. E.g. if your browse to `http://arduino.ip/data/put/valve_pos/<your value>`  
 you can change valve_pos value (e.g. how many % must be valve opened).
