@@ -3,7 +3,7 @@ bridge file contains `system_status` keyword.
   * "<room_name>": {
     * "<device_id>": [
       * "<device_name>",
-      * "<valve_position",
+      * "<valve_position>",
       * "<set_temperature>",
       * "<actual_temperature>",
       * "<is_valve_counted_as_heating[0:1]",
