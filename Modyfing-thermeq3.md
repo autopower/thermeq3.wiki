@@ -1,7 +1,7 @@
 # Arduino sketch
 ## Code
 There are two parts of thermeq3:
-* python code, upload into /root/ files nsm.py and run config script or edit thermeq3.json
+* python code, please use [install script](https://github.com/autopower/thermeq3/wiki/Install-application) and run config script or edit thermeq3.json
 * **arduino code, upload with IDE**, 
 
 ## What I can change in sketch?
