@@ -75,7 +75,7 @@ You can send command for thermeq by using standard yún bridge: `http://arduino.
 ### Mute warning for specific device
 `mute:<device_id>` mutes warning for defined interval, please add device ID, e.g. `mute:FF00FF`
 
-### Remove valve from ignored/adjusted valvec
+### Remove valve from ignored/adjusted valves
 `adjust:<device_id>` mutes warning for defined interval, please add device ID, e.g. `adjust:FF00FF` 
 
 ### Send mail report
