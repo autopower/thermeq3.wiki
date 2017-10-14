@@ -39,6 +39,7 @@ You can access variables by using standard yún bridge: `http://arduino.local/da
 * `ignore_opened` = how long is ignored opened windows, in minutes 
 * `ignored` = hard ignored valves, which are ignored until 31/Dec/2030
 * `interval` = interval for checking Max!Cube, in seconds,
+* `local_temp`, `local_humidity` = temperature from local sensor, must be updated manually via bridge
 * `no_oww` = set 1 if you don't wanna receive open window warnings, otherwise 0
 * `open_window_list` = list of open windows as dictionary `{'<id>': ['<room_number>', '<room_name>']}`
 * `preference` = preference mode "per" or "total"
@@ -51,6 +52,7 @@ You can access variables by using standard yún bridge: `http://arduino.local/da
 * `uptime` = system uptime 
 * `valve_switch` = when valve position is over `valve_switch` then heating is started (see `valves`)
 * `valves` = how many valves must be over `valve_switch` to start heating
+* `weather_reference` = preference for weather values ["yahoo", "owm", "local"]
 * `wrong_key` = which key from bridge file was faulty or misinterpret
 
 If you want change some values when nsm.py is running, just browse to `http://arduino.ip/data/put/interval/<your value>` 
