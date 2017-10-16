@@ -4,7 +4,7 @@ There are two parts of thermeq3:
 * python code, please use [install script](https://github.com/autopower/thermeq3/wiki/Install-application) and run config script or edit thermeq3.json
 * **arduino code, upload with IDE**, 
 
-## What I can change in sketch?
+## What I can change in yún sketch?
 In arduino sketch
 * `#define DEBUG_PRG` if you wanna print debug values via serial connection
 * `#define RELAY_PIN 10` where is the relay pin?
@@ -88,3 +88,7 @@ You can send command for thermeq by using standard yún bridge: `http://arduino.
 
 ### Check for upgrade
 `upgrade` checks for upgrade, and if new version is available, automatically upgrades thermeq3.
+
+### Variables in python code
+* maxeq3.py
+  * `self.set_zero = True`: if True and read actual temperature is 0 then this value is stored, else last known nonzero value is stored
