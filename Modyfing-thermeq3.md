@@ -91,4 +91,4 @@ You can send command for thermeq by using standard yún bridge: `http://arduino.
 
 ### Variables in python code
 * maxeq3.py
-  * `self.set_zero = True`: if True and read actual temperature is 0 then this value is stored, else last known nonzero value is stored
+  * `self.set_zero = True`: if True and read actual temperature is 0 then this value is stored, else last known nonzero value is stored, if no value is known 0.1 deg is stored
