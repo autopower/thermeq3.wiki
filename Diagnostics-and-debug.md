@@ -81,6 +81,7 @@ Probably you din't edit config.py file with correct mail server information/cred
 * if you login to linux part, `/root/psg` reports fully functional bridge (`python -d bridge`)?
 * did you insert SD crad or USB key?
 * is this storage correctly formated (fat32, extfs2/3/4)?
+* is debugging on? Please check sketch file for line `// #define DEBUG_PRG`, if no `//` on line start, then debugging is on and yún is waiting for serial connection. Please disable debugging and upload sketch again.
 
 ## Any problem or question
 Keep asking! If you have any problem or issue, just ask on [facebook](https://www.facebook.com/autopow) or via [email](mailto:autopowerdevice@gmail.com).
