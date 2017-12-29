@@ -15,4 +15,4 @@ And why 1924991999? It's simple, this is time since epoch, 1924991999=31/Dec/203
 Sometimes Max!Cube contains non functional devices or some remnants from old installations. If you need remove this specific device from cube [use this script](https://github.com/autopower/thermeq3/blob/master/support/del_dev.py). Please follow instructions in code comments.
 
 ## Any errors using dashboard
-Please check source HTML code, if code is not correctly completed (e.g. missing </html> tag), there is problem processing bridge. Non ascii characters in room names is common problem.
+Please check source HTML code, if code is not correctly completed (e.g. missing `</html>` tag), there is problem processing bridge. Non ascii characters in room names is common problem.
