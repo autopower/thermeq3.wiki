@@ -2,6 +2,7 @@
 You must modify python code, by modyfing `self.day` or `self.temp` variables in `t3_var.py` file in `/root/thermeq3` directory you can use profiles. You must also change bridge value `profile` from `normal` to:
 * `time` for using `self.day` table or
 * `temp` to use `self.temp` table.
+
 Then you must edit bridge variable `profile` from `normal` to `temp` or `time` to use profiles feature.
 
 ## Time based profile
