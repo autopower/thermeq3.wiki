@@ -3,7 +3,7 @@ You must modify python code, by modyfing `self.day` or `self.temp` variables in 
 * `time` for using `self.day` table or
 * `temp` to use `self.temp` table.
 
-Then you must edit bridge variable `profile` from `normal` to `temp` or `time` to use profiles feature. To you beta functionality you must set bridge variable `beta` from `NO` to `YES`.
+Then you must edit bridge variable `profile` from `normal` to `temp` or `time` to use profiles feature. To use beta functionality you must set bridge variable `beta` from `NO` to `YES`.
 
 ## Time based profile
 ```
