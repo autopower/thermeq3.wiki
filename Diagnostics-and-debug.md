@@ -1,5 +1,5 @@
 # How to debug?
-Python code produce these files:
+thermeq3 code produce these files:
 * `/mnt/sd<x1>/csv/<device_name>.csv`, simple comma separated value file with valve positions and temperature readings
 * `/mnt/sd<x1>/<device_name>.log`, log file, huge on `log_debug`
 * `/mnt/sd<x1>/<device_name>_error.log`, python stderr redirected, use in case of crash, or send me this file.
