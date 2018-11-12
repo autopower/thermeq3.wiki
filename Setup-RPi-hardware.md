@@ -17,4 +17,4 @@
     * relay GND to GND
     * LED diodes to GND
     * your DHW/Boiler to COM and NO (or NC) pins of relay (check your boiler documentation)
-1. connect relay to pin 7, GPIO pin 4, see picture ![pinout](https://raw.githubusercontent.com/autopower/thermeq3/wiki/rev2-gpio-bold.jpg)
+1. connect relay to pin 7, GPIO pin 4, see picture ![pinout](https://raw.githubusercontent.com/autopower/thermeq3/wiki/Rev2-GPIO-bold.jpg)
