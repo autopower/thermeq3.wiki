@@ -3,8 +3,8 @@ Check [this page](https://github.com/autopower/thermeq3/wiki/How-it-works) for b
 
 # Installation
 1. Setup hardware:
- * [Setup Yún hardware](https://github.com/autopower/thermeq3/wiki/setup-yun-hardware)
- * [Setup RPi hardware](https://github.com/autopower/thermeq3/wiki/setup-rpi-hardware)
+   * [Setup Yún hardware](https://github.com/autopower/thermeq3/wiki/setup-Yún-hardware)
+   * [Setup RPi hardware](https://github.com/autopower/thermeq3/wiki/setup-RPi-hardware)
 1. [Install application](https://github.com/autopower/thermeq3/wiki/install-application)
 1. [Modify config file](https://github.com/autopower/thermeq3/wiki/Config-file)
 
