@@ -2,7 +2,9 @@ Welcome to the [thermeq3 wiki](https://github.com/autopower/thermeq3/wiki/therme
 Check [this page](https://github.com/autopower/thermeq3/wiki/How-it-works) for basic principles.
 
 # Installation
-1. [Setup hardware](https://github.com/autopower/thermeq3/wiki/setup-hardware)
+1. Setup hardware:
+ * [Setup Yún hardware](https://github.com/autopower/thermeq3/wiki/setup-yun-hardware)
+ * [Setup RPi hardware](https://github.com/autopower/thermeq3/wiki/setup-rpi-hardware)
 1. [Install application](https://github.com/autopower/thermeq3/wiki/install-application)
 1. [Modify config file](https://github.com/autopower/thermeq3/wiki/Config-file)
 
