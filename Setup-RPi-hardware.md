@@ -1,6 +1,6 @@
 # Equipment
 * RPi
-* 5V relay
+* 3V3 relay, or 5V relay and TTL 3V3/5V converter
 * three LED diodes (or one RGB LED) and min 220ohm resistors
 * installed and correctly running ELV/EQ-3 MAX! Cube
 * boiler with switched heat by wire, via relay
