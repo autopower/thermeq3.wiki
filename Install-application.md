@@ -22,4 +22,5 @@ If you want test new universal installer, please follow these steps:
 * Run upgrade script: `/root/upgrade.sh`
 
 ## I want to install latest working alpha version
-Just use `wget --no-check-certificate --quiet -O /root/upgrade.sh https://raw.githubusercontent.com/autopower/thermeq3/master/install/alpha/upgrade.sh;chmod +x /root/upgrade.sh`
+Just use uni installer with alpha option, e.g.: `./install.sh thermeq3 alpha`
+
