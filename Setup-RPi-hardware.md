@@ -4,9 +4,7 @@
 * three LED diodes (or one RGB LED) and min 220ohm resistors
 * installed and correctly running ELV/EQ-3 MAX! Cube
 * boiler with switched heat by wire, via relay
-* python-openssl library (will be installed, if not `sudo apt-get update; sudo apt-get install python-openssl`
 * credentials for mail server with TLS (or modify code)
-* storage space on microSD or USB
  
 # Setup and install hardware
 1. Verify your ELV/EQ-3 MAX! Cube is up and running, and get its IP address.
