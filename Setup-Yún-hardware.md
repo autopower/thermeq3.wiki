@@ -4,7 +4,6 @@
 * three LED diodes (or one RGB LED) and min 220ohm resistors
 * installed and correctly running ELV/EQ-3 MAX! Cube
 * boiler with switched heat by wire, via relay
-* python-openssl library `opkg update; opkg install python-openssl`
 * credentials for mail server with TLS (or modify code)
 * storage space on microSD or USB
  
