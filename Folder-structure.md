@@ -1,5 +1,5 @@
 # Folder structure
-## Installation folders for Yún
+## Folders on Yún
 * `<storage>` is `/mnt/sda<1,2>` or `/mnt/sdb<1,2>`
 * base folder is `/root/thermeq3`
 * zipped thermeq is downloaded to `<storage>/install`
@@ -8,7 +8,7 @@
 * www folder is in `/<storage>/www` and cgi-bin in `/<storage>/www/cgi-bin`
 * CSV files are in `/<storage>/www/csv`, consolidated files are written in `/<storage>/www/csv/export`
 
-## Installation folders for Rpi
+## Folders on Rpi
 * `<storage>` is `/home/pi/thermeq3`
 * base folder is `/home/pi/thermeq3`
 * zipped thermeq is downloaded to `<storage>/install`
