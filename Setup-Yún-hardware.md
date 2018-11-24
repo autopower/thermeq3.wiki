@@ -5,7 +5,7 @@
 * installed and correctly running ELV/EQ-3 MAX! Cube
 * boiler with switched heat by wire, via relay
 * credentials for mail server with TLS (or modify code)
-* storage space on microSD or USB
+* storage space on microSD or USB, or mount remote folder (on yun as /mnt/sd<a,b>) to store data
  
 # Setup and install hardware
 1. Verify your ELV/EQ-3 MAX! Cube is up and running, and get its IP address.
