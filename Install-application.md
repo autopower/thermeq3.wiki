@@ -18,8 +18,7 @@ If you want test new universal installer, please follow these steps:
   * RPi: `/home/pi/install.sh <your installation name>`
  
 ## Upgrade application on yún
-* `wget --no-check-certificate --quiet -O /root/upgrade.sh https://raw.githubusercontent.com/autopower/thermeq3/master/install/upgrade.sh;chmod +x /root/upgrade.sh`
-* Run upgrade script: `/root/upgrade.sh`
+Simply unzip thermeq3.zip into the /root/thermeq3 folder.
 
 ## I want to install latest working alpha version
 Just use uni installer with alpha option, e.g.: `./install.sh thermeq3 alpha`
