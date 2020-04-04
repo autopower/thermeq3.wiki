@@ -25,7 +25,7 @@ ota:
 web_server:
   auth:
     username: !secret esphome_http_username
-    password: !secret esphome_http_username
+    password: !secret esphome_http_password
     
 binary_sensor:
   - platform: gpio
@@ -56,3 +56,17 @@ light:
     output: sv01_led
     id: led
 ```
+
+And then edit `extaction.py` accordingly:
+```
+"relay": ["digest", "username", "password", "post", "url_1", "action_off", "action_on"],
+```
+change to:
+```
+"relay": ["digest", "esphome_http_username", "esphome_http_password", "post", "fqdn_or_ip", "/switch/your_relay_name/turn_off", "/switch/your_relay_name/turn_on"],
+```
+where:
+* `esphome_http_username` is username used in config file
+* `esphome_http_password` is password used in config file
+* `fqdn_or_ip` is fqdn from config file
+* `your_relay_name` is relay name from config file
