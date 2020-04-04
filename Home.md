@@ -5,7 +5,7 @@ Check [this page](https://github.com/autopower/thermeq3/wiki/How-it-works) for b
 1. Setup hardware:
    * [Setup Yún hardware](https://github.com/autopower/thermeq3/wiki/setup-Yún-hardware)
    * [Setup RPi hardware](https://github.com/autopower/thermeq3/wiki/setup-RPi-hardware)
-   * [Setup sonoff](https://github.com/autopower/thermeq3/wiki/Support-for-Sonoff-SV-with-esphome) if you are wanna use other than directly connected relay
+   * [Setup sonoff](https://github.com/autopower/thermeq3/wiki/Support-for-Sonoff-SV-with-esphome) if you are using other than directly connected relay
 1. [Install application](https://github.com/autopower/thermeq3/wiki/install-application)
 1. [Modify config file](https://github.com/autopower/thermeq3/wiki/Config-file)
 
