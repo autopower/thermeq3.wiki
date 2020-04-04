@@ -17,4 +17,11 @@
 * www folder is in `/var/www/html` and cgi-bin in `/usr/lib/cgi-bin`
 * CSV files are in `/<storage>/csv`, consolidated files are written in `/<storage>/csv/export`
 
-
+## Folders on Docker
+* `<storage>` is `/mnt/data`
+* base folder is `/thermeq3`
+* zipped thermeq is downloaded to `<storage>/install`
+* and the is unzipped to `/thermeq3`
+* there are no shell scripts
+* http/www functionality not working, but www folder is in `/<storage>/www` and cgi-bin in `/<storage>/www/cgi-bin`
+* CSV files are in `/<storage>/www/csv`, consolidated files are written in `/<storage>/www/csv/export`
