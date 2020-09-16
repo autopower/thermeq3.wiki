@@ -10,5 +10,7 @@ where `stp.per_switch` is value in %. So if you have 10 valves in house and `stp
 valves positions are 80+, relay is switched on. You can turn on this feature by `stp.preference="per"` in python code.
 If you need only simple total value, set `stp.preference="total"` and setup `total_switch` variable.
 
+Many more conditions are counted, e.g. open windows. If Max!Cube error occured, e.g. configuration cleared, thermeq3 supports fail safe operation, when heating according to internal manual setup.
+
 On start LEDs blink 4 times, then remains lit until arduino yun bridge component is initialized. 
 Then blinks 4 times again.
