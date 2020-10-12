@@ -57,11 +57,11 @@ light:
     id: led
 ```
 
-And then edit `extaction.py` accordingly:
+And then edit source `extaction.py`:
 ```
 "relay": ["digest", "username", "password", "post", "url_1", "action_off", "action_on"],
 ```
-change to:
+to:
 ```
 "relay": ["digest", "esphome_http_username", "esphome_http_password", "post", "fqdn_or_ip", "/switch/your_relay_name/turn_off", "/switch/your_relay_name/turn_on"],
 ```
